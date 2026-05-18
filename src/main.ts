@@ -1,11 +1,6 @@
-import {
-  bootstrapApplication,
-  provideNativeScriptHttpClient,
-  provideNativeScriptRouter,
-  runNativeScriptAngularApp,
-} from '@nativescript/angular';
 import { provideZonelessChangeDetection } from '@angular/core';
-import { withInterceptorsFromDi } from '@angular/common/http';
+import { runNativeScriptAngularApp, provideNativeScriptRouter, provideNativeScriptHttpClient, bootstrapApplication } from '@nativescript/angular';
+import { provideHttpClient, withInterceptorsFromDi } from '@angular/common/http';
 import { routes } from './app/app.routes';
 import { AppComponent } from './app/app.component';
 
